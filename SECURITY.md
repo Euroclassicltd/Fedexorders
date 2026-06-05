@@ -26,3 +26,22 @@ Sensitive information must be stored using environment variables, protected conf
 Responsible Disclosure
 
 Please do not publicly disclose security vulnerabilities until they have been reviewed and remediated.
+
+Security Policy
+Reporting a Vulnerability
+
+If you discover a security vulnerability, data exposure, or security incident, please report it immediately.
+
+Contact: info@omegaportawalls.com
+
+Security Controls
+
+Security findings are reviewed regularly and prioritized based on severity.
+
+Critical vulnerabilities are targeted for remediation within 7 days.
+
+High severity vulnerabilities are targeted for remediation within 30 days.
+
+Credentials, API keys, and secrets must never be committed to this repository.
+
+Sensitive information must be stored using environment variables or secure secret management solutions.
